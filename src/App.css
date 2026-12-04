@@ -1,0 +1,34 @@
+.parent button{
+   padding: 30px;
+   background-color: burlywood;
+   color: white;
+   cursor: pointer;
+   border: 3px solid black;
+   border-radius:10px ;
+}
+.parent{
+  text-align: center;
+  align-items: center;
+}
+
+.parent h1{
+  background-color: yellowgreen;
+  color: red;
+  padding: 30px;
+  border: 3px solid black;
+  border-radius:10px ;
+}
+
+ .rddd img{
+  height:300px;
+  width:300px;
+  border-radius:10px
+}
+
+.child{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 15px;
+}
