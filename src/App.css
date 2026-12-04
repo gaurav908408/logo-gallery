@@ -1,38 +1,98 @@
-.parent button{
-   padding: 30px;
-   background-color: burlywood;
-   color: white;
-   cursor: pointer;
-   border: 3px solid black;
-   border-radius:10px ;
-}
- .parent button:hover{
-  background-color: rgb(209, 120, 4);
-   transform: scale(1.1);
- }
-.parent{
+
+/* Main Container */
+.parent {
+  min-height: 100vh;
+  padding: 25px;
   text-align: center;
-  align-items: center;
+  background-color: #f5f7f8;
 }
 
-.parent h1{
+/* Heading */
+.parent h1 {
   background-color: yellowgreen;
-  color: red;
-  padding: 30px;
-  border: 3px solid black;
-  border-radius:10px ;
+  color: #fff;
+  padding: 25px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
 }
 
- .rddd img{
-  height:300px;
-  width:300px;
-  border-radius:10px
+/* Button */
+.parent button {
+  padding: 14px 35px;
+  background-color: #795548;
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+
+  transition: all 0.3s ease;
 }
 
-.child{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 20px;
-    margin-left: 15px;
+.parent button:hover {
+  background-color: #d17804;
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Gallery */
+.child {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+/* Image Card */
+.rddd {
+  background-color: white;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Card Hover */
+.rddd:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Images */
+.rddd img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 9px;
+  display: block;
+}
+
+/* Author Name */
+.rddd h2 {
+  font-size: 18px;
+  color: #333;
+  margin: 15px 0 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .parent {
+    padding: 12px;
+  }
+
+  .parent h1 {
+    font-size: 23px;
+    padding: 18px;
+  }
+
+  .child {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
 }
