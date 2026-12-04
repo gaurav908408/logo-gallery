@@ -6,6 +6,10 @@
    border: 3px solid black;
    border-radius:10px ;
 }
+ .parent button:hover{
+  background-color: rgb(209, 120, 4);
+   transform: scale(1.1);
+ }
 .parent{
   text-align: center;
   align-items: center;
